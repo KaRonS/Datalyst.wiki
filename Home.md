@@ -1,0 +1,9 @@
+Welcome to the Datalyst wiki!
+
+A few websites that we that will help us in the future:
+
+Data Pulling websites:
+http://trialsresults.usatf.org
+
+Informal Websites:
+http://run-down.com/statistics/calcs_explained.php
