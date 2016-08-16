@@ -14,6 +14,7 @@ https://www.iaaf.org/athletes/united-states/trayvon-bromell-273179.
 
 Jimmy Vicaut:
 https://www.iaaf.org/athletes/france/jimmy-vicaut-248925
+http://www.all-athletics.com/node/266911
 
 MEITE Ben Youssef:
 https://www.iaaf.org/athletes/cote-divoire/ben-youssef-meite-196009
